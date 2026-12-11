@@ -2,14 +2,15 @@
 
 # Nimrode Ainga
 
-### Python Backend Engineer · Data Engineer · Founder, Ainga Data Labs
+### Python Backend Engineer · Data Engineer · GTM Engineer · Founder, Ainga Data Labs
 
-**I build backend systems and data pipelines that turn fragmented external information into reliable, structured intelligence.**
+**I build backend systems, data pipelines, and revenue intelligence workflows that turn fragmented external information into reliable data and actionable business opportunities.**
 
 [Website](https://aingadatalabs.com) · [GitHub](https://github.com/Nim-tech-arch) · [ADL GitHub](https://github.com/aingadatalabs) · [Email](mailto:hello@aingadatalabs.com)
 
 [![Backend Engineering](https://img.shields.io/badge/FOCUS-Python%20Backend-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/Nim-tech-arch)
 [![Data Engineering](https://img.shields.io/badge/FOCUS-Data%20Engineering-2563EB?style=for-the-badge)](https://github.com/Nim-tech-arch)
+[![GTM Engineering](https://img.shields.io/badge/FOCUS-GTM%20Engineering-7C3AED?style=for-the-badge)](https://github.com/aingadatalabs)
 [![Founder](https://img.shields.io/badge/FOUNDER-Ainga%20Data%20Labs-111827?style=for-the-badge)](https://aingadatalabs.com)
 
 </div>
@@ -18,15 +19,21 @@
 
 ## About
 
-I am a Python-focused **Backend and Data Engineer** with five years of experience across backend development, data engineering, automation, software quality, and API integration.
+I am a **Backend, Data, and GTM Engineer** with five years of experience across backend development, data engineering, automation, software quality, API integration, and hands-on B2B go-to-market infrastructure.
 
-My work focuses on building dependable systems for collecting, validating, transforming, enriching, storing, and serving data. I work across the data-product lifecycle:
+I build dependable systems for collecting, validating, transforming, enriching, storing, and serving data. I also apply those systems to commercial workflows: discovering target accounts, detecting business signals, enriching company records, qualifying prospects against ideal customer profiles (ICPs), and preparing actionable intelligence for outreach.
 
-**External Sources → Ingestion → Validation → Normalization → Enrichment → Storage → APIs → Intelligence Products**
+My work connects three disciplines:
 
-My core engineering toolkit includes Python, SQL, FastAPI, PostgreSQL, DuckDB, Docker, Linux, automated testing, and data formats such as JSONL and Apache Parquet. I also build supporting interfaces with React and TypeScript when a project requires a user-facing layer.
+- **Backend Engineering:** APIs, integrations, event-driven services, and reliable application components.
+- **Data Engineering:** ingestion, transformation, validation, enrichment, storage, and data quality.
+- **GTM Engineering:** prospect discovery, market intelligence, buying-signal detection, ICP qualification, account prioritization, and revenue workflow automation.
 
-I am the founder of **Ainga Data Labs (ADL)**, where I build data infrastructure and intelligence systems for business and market-data use cases.
+**External Sources → Ingestion → Validation → Normalization → Enrichment → ICP Qualification → Intelligence Delivery → GTM Workflows**
+
+My core technical toolkit includes Python, SQL, FastAPI, PostgreSQL, DuckDB, Docker, Linux, automated testing, and data formats such as JSONL and Apache Parquet. I also build supporting interfaces with React and TypeScript when a project requires a user-facing layer.
+
+I am the founder of **Ainga Data Labs (ADL)**, where I build data infrastructure and intelligence systems for B2B market research, prospect intelligence, and revenue operations. My work spans both engineering the underlying systems and applying their outputs to real GTM workflows.
 
 > **Engineering principle:** Don't collect data without a clear purpose for using it.
 
@@ -38,6 +45,7 @@ I am the founder of **Ainga Data Labs (ADL)**, where I build data infrastructure
 |---|---|
 | **Backend Engineering** | Python services, FastAPI, REST APIs, request validation, webhooks, integrations, health checks |
 | **Data Engineering** | ETL/ELT workflows, ingestion, transformation, normalization, enrichment, incremental processing |
+| **GTM Engineering & Revenue Intelligence** | Prospect and account discovery, company research, hiring/funding/expansion signals, multi-source enrichment, ICP scoring, account qualification, segmentation, and outbound data preparation |
 | **Data Quality** | Schema validation, deduplication, entity resolution, testing, data integrity |
 | **Web Data Acquisition** | API-based collection, HTML extraction, Playwright, Selenium, browser automation |
 | **Data Storage & Modeling** | PostgreSQL, DuckDB, SQLite, JSONL, CSV, Parquet, Bronze/Silver/Gold organization |
@@ -65,11 +73,14 @@ ADL-SignalForge is a modular B2B intelligence pipeline built to discover organiz
 - Added incremental execution patterns, checkpoints, validation, and operational safeguards.
 - Developed FastAPI components and health checks to support internal workflows and downstream data access.
 - Organized shared pipeline capabilities so different campaigns can use distinct target-account criteria.
+- Connected engineering outputs to practical GTM workflows, including target-account research, segmentation, prioritization, and founder-level prospecting.
+- Designed the pipeline around commercial use cases rather than data collection in isolation.
 
 **Recent implementation: YC company intelligence**
 - Processed a dataset of **843 YC companies** through the qualification workflow.
 - Identified **101 qualified companies** in the current target segment: 55 Tier 1 and 46 Tier 2.
 - Expanded the qualified company set into **213 founder-level outreach records** for targeted research and prospecting.
+- Used the resulting dataset to support signal-led account selection and personalized founder outreach.
 
 The counts above describe a project dataset snapshot, not a claim about the total YC company population.
 
@@ -131,7 +142,7 @@ A multi-source property-data collection system covering dynamic listing platform
 ### Founder & Backend / Data Engineer — Ainga Data Labs (ADL)
 **2026 – Present**
 
-Building Python-based backend services, data pipelines, and intelligence products.
+Building Python-based backend services, data pipelines, and revenue intelligence products for B2B go-to-market workflows.
 
 - Design modular backend components and FastAPI services.
 - Build asynchronous ingestion workflows using Python `asyncio` and HTTPX.
@@ -141,6 +152,9 @@ Building Python-based backend services, data pipelines, and intelligence product
 - Implement incremental processing, checkpoints, retries, idempotency, validation, and structured logging.
 - Maintain Docker/Linux development environments, GitHub repositories, and CI workflows.
 - Integrate backend services with React and TypeScript interfaces where required.
+- Translate commercial targeting requirements into data collection, enrichment, qualification, and prioritization workflows.
+- Support signal-driven prospect research and outbound campaigns by turning company activity and market information into structured account intelligence.
+- Develop reusable intelligence workflows for agency and B2B use cases.
 
 ### Certified Technical Engineer — micro1
 **2025 – Present**
@@ -194,6 +208,10 @@ Python libraries and tools: `asyncio`, `httpx`, Pandas, Polars, NumPy, Pydantic.
 
 Also: JSON, JSONL, CSV, relational schema design, indexing, data normalization, and analytical storage.
 
+### GTM Engineering & Revenue Intelligence
+
+Capabilities include company and account discovery, market research automation, hiring/funding/expansion signal detection, multi-source company enrichment, entity resolution, ICP scoring, account segmentation, buying-readiness assessment, and structured prospect-data delivery.
+
 ### Data Acquisition & Automation
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
@@ -224,6 +242,7 @@ I approach engineering as the design of systems that need to remain understandab
 - **Maintainability:** modular code, typing, tests, and useful documentation.
 - **Operational visibility:** structured logs, health checks, and actionable error handling.
 - **Business relevance:** data collection and processing should serve a defined analytical or operational need.
+- **GTM alignment:** intelligence should help answer who to target, why now, and what evidence supports prioritizing an account.
 
 ---
 
@@ -245,8 +264,8 @@ I approach engineering as the design of systems that need to remain understandab
 
 <div align="center">
 
-**Python Backend Engineering · Data Engineering · Intelligence Systems**
+**Backend Engineering · Data Engineering · GTM Engineering**
 
-*Building reliable systems that turn fragmented data into useful intelligence.*
+*Building reliable systems that turn fragmented data into actionable intelligence and revenue opportunities.*
 
 </div>
