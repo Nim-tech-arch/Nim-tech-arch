@@ -1,263 +1,252 @@
-## Hi there 👋
-
 <div align="center">
 
 # Nimrode Ainga
 
-### Full-Stack Data Engineer · Backend & Data Systems · Founder, Ainga Data Labs
+### Python Backend Engineer · Data Engineer · Founder, Ainga Data Labs
 
-**I build data-intensive software end-to-end — from web data ingestion and validation to backend APIs, data products, and user-facing intelligence systems.**
+**I build backend systems and data pipelines that turn fragmented external information into reliable, structured intelligence.**
 
-[Website](https://aingadatalabs.com) • [GitHub](https://github.com/Nim-tech-arch) • [ADL GitHub](https://github.com/aingadatalabs) • [Email](mailto:hello@aingadatalabs.com)
+[Website](https://aingadatalabs.com) · [GitHub](https://github.com/Nim-tech-arch) · [ADL GitHub](https://github.com/aingadatalabs) · [Email](mailto:hello@aingadatalabs.com)
 
-[![Ainga Data Labs](https://img.shields.io/badge/FOUNDER-Ainga%20Data%20Labs-000000?style=for-the-badge&logo=github&logoColor=white)](https://aingadatalabs.com)
-[![Full-Stack Data Engineer](https://img.shields.io/badge/ROLE-Full--Stack%20Data%20Engineer-2563EB?style=for-the-badge)](https://github.com/Nim-tech-arch)
-[![Email](https://img.shields.io/badge/EMAIL-hello%40aingadatalabs.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@aingadatalabs.com)
-[![GitHub Org](https://img.shields.io/badge/ORG-@aingadatalabs-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aingadatalabs)
+[![Backend Engineering](https://img.shields.io/badge/FOCUS-Python%20Backend-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/Nim-tech-arch)
+[![Data Engineering](https://img.shields.io/badge/FOCUS-Data%20Engineering-2563EB?style=for-the-badge)](https://github.com/Nim-tech-arch)
+[![Founder](https://img.shields.io/badge/FOUNDER-Ainga%20Data%20Labs-111827?style=for-the-badge)](https://aingadatalabs.com)
 
 </div>
 
 ---
 
-## 💡 About Me
+## About
 
-I am a **Full-Stack Data Engineer** focused on building systems that turn fragmented external data into structured, validated, and decision-ready intelligence.
+I am a Python-focused **Backend and Data Engineer** with five years of experience across backend development, data engineering, automation, software quality, and API integration.
 
-My engineering work spans the complete data-product lifecycle:
+My work focuses on building dependable systems for collecting, validating, transforming, enriching, storing, and serving data. I work across the data-product lifecycle:
 
-**Web Data → Ingestion → Validation →Internal $ External enrichments → Transformation → Storage → APIs → Intelligence Products → User Interface**
+**External Sources → Ingestion → Validation → Normalization → Enrichment → Storage → APIs → Intelligence Products**
 
-My primary focus is **Python backend engineering, data engineering, web automation, API systems, and full-stack data products**. I also work across React, TypeScript, Docker/Linux environments, CI/CD, automated testing, and security-oriented code review.
+My core engineering toolkit includes Python, SQL, FastAPI, PostgreSQL, DuckDB, Docker, Linux, automated testing, and data formats such as JSONL and Apache Parquet. I also build supporting interfaces with React and TypeScript when a project requires a user-facing layer.
 
-I currently work as a **Technical Analyst & Code Auditor at Micro1**, evaluating Python backend systems for architectural flaws, security issues, runtime inefficiencies, testing gaps, and maintainability concerns.
+I am the founder of **Ainga Data Labs (ADL)**, where I build data infrastructure and intelligence systems for business and market-data use cases.
 
-I am also the founder of **Ainga Data Labs (ADL)**, where I am building data infrastructure and intelligence products around real-world external data.
-
-> **Engineering principle:** Don't scrape without a business question.
+> **Engineering principle:** Don't collect data without a clear purpose for using it.
 
 ---
 
-## 🏗️ What I Build
+## What I Work On
 
-| Area | What I Work On |
-| :--- | :--- |
-| **Data Engineering** | ETL/ELT, ingestion pipelines, validation, deduplication, enrichment, orchestration |
-| **Backend Engineering** | Python, FastAPI, REST APIs, Node.js, Express, webhooks, API contracts |
-| **Web Data Systems** | Selenium, Playwright, requests/HTML-first extraction, browser fallbacks, caching |
-| **Data Architecture** | Bronze / Silver / Gold layers, multi-tenant systems, analytics-ready datasets |
-| **Frontend & Products** | React 19, TypeScript, JavaScript, Vite, Tailwind CSS 4 |
-| **Engineering Quality** | pytest, unittest, Bandit, Mypy, Flake8, architecture & security review |
-| **Infrastructure** | Docker, Linux/Ubuntu/WSL, Git, GitHub, GitLab, GitHub Actions, CI/CD |
-| **Storage & Analysis** | PostgreSQL, SQLite, Pandas, NumPy, JSON/JSONL, CSV, Parquet, Jupyter |
+| Area | Focus |
+|---|---|
+| **Backend Engineering** | Python services, FastAPI, REST APIs, request validation, webhooks, integrations, health checks |
+| **Data Engineering** | ETL/ELT workflows, ingestion, transformation, normalization, enrichment, incremental processing |
+| **Data Quality** | Schema validation, deduplication, entity resolution, testing, data integrity |
+| **Web Data Acquisition** | API-based collection, HTML extraction, Playwright, Selenium, browser automation |
+| **Data Storage & Modeling** | PostgreSQL, DuckDB, SQLite, JSONL, CSV, Parquet, Bronze/Silver/Gold organization |
+| **Workflow Reliability** | Checkpoints, retries, exponential backoff, idempotency, structured logging, recovery |
+| **Frontend Integration** | React, TypeScript, JavaScript, Vite, Tailwind CSS |
+| **Engineering Quality & Delivery** | pytest, unittest, Mypy, Flake8, Bandit, Docker, Linux, GitHub Actions, CI/CD |
 
 ---
 
-## 🚀 Featured Engineering Systems
+## Featured Projects
 
-### 🛒 [Shopify Intelligence Pipeline](https://github.com/Nim-tech-arch/Shopify-Intelligence-Pipeline)
+### 1. ADL-SignalForge — Revenue Intelligence & Lead Operations
 
-**Multi-store data ingestion and intelligence platform**
+**Python · FastAPI · DuckDB · PostgreSQL · Parquet · JSONL**
 
-An end-to-end pipeline for Shopify storefront data spanning ingestion, normalization, snapshots, enrichment, Silver analytics, Gold customer-facing datasets, and API serving.
+[Repository](https://github.com/aingadatalabs/ADL-SignalForge)
 
-**Engineering focus:**
+ADL-SignalForge is a modular B2B intelligence pipeline built to discover organizations, collect company information and business signals, normalize and enrich records, qualify accounts against defined ideal customer profiles (ICPs), and prepare structured outputs for downstream sales and agency workflows.
 
-- Multi-store / tenant isolation
-- Store-specific filtering
-- Silver → Gold data transformation
-- FastAPI serving layer
-- API contracts
-- Webhook events
-- Retries and idempotency
-- Delivery logging
-- Endpoint health tracking
+**Core engineering work**
+- Built modular ingestion and processing stages for collecting company and market intelligence from external sources.
+- Implemented normalization, deduplication, and organization-level entity resolution.
+- Developed enrichment and configurable ICP qualification/scoring workflows.
+- Structured data processing and storage with DuckDB, PostgreSQL, JSONL, and Parquet.
+- Added incremental execution patterns, checkpoints, validation, and operational safeguards.
+- Developed FastAPI components and health checks to support internal workflows and downstream data access.
+- Organized shared pipeline capabilities so different campaigns can use distinct target-account criteria.
 
-**Stack**
+**Recent implementation: YC company intelligence**
+- Processed a dataset of **843 YC companies** through the qualification workflow.
+- Identified **101 qualified companies** in the current target segment: 55 Tier 1 and 46 Tier 2.
+- Expanded the qualified company set into **213 founder-level outreach records** for targeted research and prospecting.
 
+The counts above describe a project dataset snapshot, not a claim about the total YC company population.
+
+---
+
+### 2. ADL Intelligence Listener — Event-Driven Signal Ingestion
+
+**Python · REST APIs · Webhooks · Event-Driven Processing**
+
+An integration component designed to receive external updates, validate and normalize event payloads, and route structured business signals into ADL's downstream intelligence workflows.
+
+**Engineering focus**
+- Webhook and API-based event ingestion.
+- Payload validation and normalization.
+- Structured error handling.
+- Routing signals into enrichment and account-qualification stages.
+- Reusable integration components for connecting additional data sources.
+
+---
+
+### 3. SSIP — Shopify Intelligence Pipeline
+
+**Python · Pandas · FastAPI · Docker · Parquet · Webhooks**
+
+[Repository](https://github.com/Nim-tech-arch/Shopify-Intelligence-Pipeline)
+
+A multi-store data pipeline for collecting, processing, and organizing Shopify store and product information for downstream analysis.
+
+**Engineering focus**
+- Multi-source ingestion and structured data processing.
+- Store-aware processing and separation of store datasets.
+- Snapshot tracking and change detection across ingestion runs.
+- Data normalization and layered Silver/Gold transformations.
+- Webhook handling and API delivery.
+- Retries, idempotency, delivery logs, and endpoint health checks.
+
+---
+
+### 4. HIP — Housing Intelligence Pipeline
+
+**Python · Playwright · Selenium · JSONL · Parquet**
+
+[Repository](https://github.com/Nim-tech-arch/Housing-Intelligence-Pipeline)
+
+A multi-source property-data collection system covering dynamic listing platforms including Property24, PigiaMe, and BuyRentKenya.
+
+**Engineering focus**
+- Browser automation and extraction from dynamic web pages.
+- Configurable collection and checkpoint-based incremental runs.
+- Normalization and deduplication of property records.
+- Caching, retries, and backoff to improve collection reliability.
+- Structured JSONL and Parquet outputs.
+- Bronze, Silver, and Gold data organization for downstream use.
+
+---
+
+## Professional Experience
+
+### Founder & Backend / Data Engineer — Ainga Data Labs (ADL)
+**2026 – Present**
+
+Building Python-based backend services, data pipelines, and intelligence products.
+
+- Design modular backend components and FastAPI services.
+- Build asynchronous ingestion workflows using Python `asyncio` and HTTPX.
+- Integrate external APIs and web-based data sources.
+- Develop normalization, deduplication, entity-resolution, enrichment, and qualification workflows.
+- Manage structured and analytical data with PostgreSQL, DuckDB, JSONL, and Parquet.
+- Implement incremental processing, checkpoints, retries, idempotency, validation, and structured logging.
+- Maintain Docker/Linux development environments, GitHub repositories, and CI workflows.
+- Integrate backend services with React and TypeScript interfaces where required.
+
+### Certified Technical Engineer — micro1
+**2025 – Present**
+
+Contribute to technical evaluation and software-quality workflows involving Python applications, backend systems, data-processing logic, and AI-generated code.
+
+- Review Python code and backend implementations for correctness, readability, and maintainability.
+- Evaluate data-processing workflows, API implementations, and transformation logic.
+- Examine application architecture, data structures, and schema definitions.
+- Assess asynchronous Python implementations and error-handling behavior.
+- Develop and review tests covering normal execution, edge cases, invalid inputs, and unexpected behavior.
+- Identify logical errors, insecure patterns, missing validation, and weaknesses in AI-generated code.
+- Provide structured technical feedback on implementation quality and reliability.
+
+### Software QA, Automation & Data Engineer — Compassion International
+**2022 – 2025**
+
+Worked across software quality assurance, Python automation, data validation, and application integration.
+
+- Developed Python automation scripts for data validation and repeatable testing.
+- Built JSON/YAML validation routines for required fields, data types, and schema consistency.
+- Created API, integration, and regression checks.
+- Used pytest and Selenium-based browser automation to verify application behavior.
+- Investigated defects, data discrepancies, and unexpected API behavior.
+- Worked with Linux and Docker-based environments.
+- Supported CI workflows and applied Bandit, Mypy, and Flake8 for code-quality checks.
+
+---
+
+## Technical Stack
+
+### Languages & Data Processing
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Parquet](https://img.shields.io/badge/Parquet-808080?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
----
-
-### 🏠 [Housing Intelligence Pipeline](https://github.com/Nim-tech-arch/Housing-Intelligence-Pipeline)
-
-**Multi-source marketplace data platform**
-
-A data platform ingesting fragmented housing listings from **Property24, PigiaMe, and BuyRentKenya**, transforming raw external data through Bronze, Silver, and Gold layers.
-
-**Engineering focus:**
-
-- Configurable ingestion engines
-- Requests / HTML-first extraction
-- Browser fallback
-- Retry and backoff strategies
-- Caching
-- Validation
-- Deduplication
-- Silver-layer enrichment
-- Gold analytical and client datasets
-- Pipeline orchestration
-
-**Stack**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
-![Parquet](https://img.shields.io/badge/Parquet-808080?style=flat-square)
-
----
-
-### ⚙️ High-Throughput Web Ingestion
-
-**Fault-tolerant web extraction and automation**
-
-A reusable web extraction system designed around dynamic rendering, authenticated sessions, retry strategies, timeout handling, caching, and structured data extraction.
-
-**Stack**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
-
----
-
-### 🔐 Secure Authentication & Key Storage CLI
-
-**Local credential management and security-focused Python tooling**
-
-A modular CLI for secure local credential storage, built around encryption, input validation, and separation between cryptographic utilities and interface logic.
-
-**Stack**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Cryptography](https://img.shields.io/badge/Cryptography-FF6F00?style=flat-square)
-![CLI](https://img.shields.io/badge/Interface-CLI-4EAA25?style=flat-square)
-
----
-
-## 🧠 Technical Capability
+Python libraries and tools: `asyncio`, `httpx`, Pandas, Polars, NumPy, Pydantic.
 
 ### Backend & APIs
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![REST](https://img.shields.io/badge/REST%20APIs-2563EB?style=flat-square)
+![Webhooks](https://img.shields.io/badge/Webhooks-555555?style=flat-square)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-0055DA?style=for-the-badge)
-![Webhooks](https://img.shields.io/badge/Webhooks-6B7280?style=for-the-badge)
+### Databases & Storage
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Parquet](https://img.shields.io/badge/Apache%20Parquet-808080?style=flat-square)
 
-### Data Engineering & Analytics
+Also: JSON, JSONL, CSV, relational schema design, indexing, data normalization, and analytical storage.
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Parquet](https://img.shields.io/badge/Parquet-808080?style=for-the-badge)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![ETL/ELT](https://img.shields.io/badge/ETL%2FELT-Architecture-FF6F00?style=for-the-badge)
-![Medallion Architecture](https://img.shields.io/badge/Bronze%2FSilver%2FGold-Architecture-FF6F00?style=for-the-badge)
+### Data Acquisition & Automation
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
 
-### Web Data & Automation
+### Frontend
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
-![Web Automation](https://img.shields.io/badge/Web-Automation-111827?style=for-the-badge)
-![Data Validation](https://img.shields.io/badge/Data-Validation-374151?style=for-the-badge)
+### Infrastructure & Quality
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 
-### Frontend & Product Engineering
-
-![React 19](https://img.shields.io/badge/React_19-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML/CSS](https://img.shields.io/badge/HTML%2FCSS-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind CSS 4](https://img.shields.io/badge/Tailwind_CSS_4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-### Engineering Quality & Infrastructure
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux%2FWSL-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-![Mypy](https://img.shields.io/badge/Mypy-2F6DB0?style=for-the-badge)
-![Bandit](https://img.shields.io/badge/Bandit-Security-000000?style=for-the-badge)
-![Flake8](https://img.shields.io/badge/Flake8-Quality-000000?style=for-the-badge)
+Also: `unittest`, Mypy, Flake8, Bandit, CI/CD, Cloudflare DNS, SPF, and DKIM.
 
 ---
 
-## 🔍 Engineering Perspective
+## Engineering Principles
 
-I approach engineering from the perspective of **systems rather than isolated scripts**.
+I approach engineering as the design of systems that need to remain understandable and dependable as inputs, integrations, and requirements change.
 
-When building a data product, I care about:
-
-- **Reliability** — retries, timeouts, validation and failure handling
-- **Data quality** — normalization, deduplication, enrichment and traceability
-- **Architecture** — clear boundaries between ingestion, storage, services and products
-- **Maintainability** — readable code, testing, typing and documentation
-- **Security** — defensive validation and security-oriented review
-- **Observability** — logs, health tracking and operational visibility
-- **Business relevance** — building systems around decisions, not scraping for its own sake
-
-> **Don't scrape without a business question.**
+- **Reliability:** bounded retries, timeouts, idempotency, checkpoints, and recoverable processing.
+- **Data quality:** validation, normalization, deduplication, entity resolution, and provenance awareness.
+- **Clear architecture:** separation of ingestion, processing, persistence, APIs, and interfaces.
+- **Maintainability:** modular code, typing, tests, and useful documentation.
+- **Operational visibility:** structured logs, health checks, and actionable error handling.
+- **Business relevance:** data collection and processing should serve a defined analytical or operational need.
 
 ---
 
-## 🧪 Engineering Evaluation & Code Review
+## Education & Certifications
 
-My engineering background also includes evaluating and improving existing software.
-
-At **Micro1**, I audit Python backend solutions for:
-
-- Architectural weaknesses
-- Security vulnerabilities
-- Runtime inefficiencies
-- Logic and correctness issues
-- Testing gaps
-- Exception handling
-- Type-safety concerns
-- Maintainability and code quality
-
-Previously, I evaluated and optimized **1,000+ Python backend architectures, algorithms and scripts**, including refactoring legacy/synchronous code, applying modern Python patterns such as `asyncio`, and building pytest coverage for edge cases and behavioral correctness.
+- **B.Sc. in Software Development & Automation Engineering** — 2017–2021
+- **Certified Technical Program Support** — micro1, May 2026
+- **ICDL Profile Certificate** — ICDL Africa, May 2026
 
 ---
 
-## 🌐 Full-Stack Data Product Direction
+## Connect
 
-My current engineering direction sits at the intersection of:
-
-**Data Engineering + Backend Systems + Web Automation + AI/Data Evaluation + Product Engineering**
-
-Through **Ainga Data Labs**, I am building toward reusable intelligence infrastructure that can transform fragmented external data into structured products, APIs, analytics and decision-support systems.
-
-### Ainga Data Labs
-
-**Data infrastructure. Intelligence products. Decision-ready data.**
-
-[🌐 Website](https://aingadatalabs.com) • [💻 GitHub](https://github.com/aingadatalabs) • [✉️ Email](mailto:hello@aingadatalabs.com)
-
----
-
-## 📚 Education & Certifications
-
-**Bachelor of Science — Software Development & Automation Engineering**
-
-**Certified Program / Technical Support — Micro1**  
-May 2026
-
-**ICDL Profile Certificate — ICDL Africa**  
-May 2026
-
----
+- **Website:** [aingadatalabs.com](https://aingadatalabs.com)
+- **Personal GitHub:** [github.com/Nim-tech-arch](https://github.com/Nim-tech-arch)
+- **ADL GitHub:** [github.com/aingadatalabs](https://github.com/aingadatalabs)
+- **Email:** [hello@aingadatalabs.com](mailto:hello@aingadatalabs.com)
+- **Location / work preference:** East Africa (EAT, UTC+3) · Remote and distributed teams
 
 <div align="center">
 
-### FULL-STACK DATA ENGINEER
-### BACKEND & DATA SYSTEMS
-### INTELLIGENCE PRODUCTS
+**Python Backend Engineering · Data Engineering · Intelligence Systems**
 
-**Building systems that turn messy data into useful intelligence.**
+*Building reliable systems that turn fragmented data into useful intelligence.*
 
 </div>
